@@ -1,0 +1,103 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap");
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: #1a56db66;
+  border-radius: 4px;
+}
+.entry-card {
+  transition:
+    box-shadow 0.2s,
+    transform 0.2s,
+    border-color 0.2s;
+}
+.entry-card:hover {
+  box-shadow: 0 4px 20px rgba(26, 86, 219, 0.13) !important;
+  transform: translateY(-1px);
+  border-color: #1a56db55 !important;
+}
+.pres-card {
+  transition:
+    border-color 0.2s,
+    background 0.1s,
+    transform 0.2s;
+}
+.pres-card:hover {
+  border-color: #1a56db !important;
+  transform: translateY(-1px);
+}
+.skill-bar-fill {
+  transition: width 1.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.pub-link {
+  transition:
+    opacity 0.2s,
+    transform 0.2s;
+}
+.pub-link:hover {
+  opacity: 0.85;
+  transform: translateX(2px);
+}
+.contact-item:hover span {
+  color: #1a56db !important;
+}
+.lang-btn {
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  padding: 3px 9px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  transition: all 0.2s;
+}
+.lang-btn:hover {
+  opacity: 0.85;
+}
+@media (max-width: 900px) {
+  .cv-layout {
+    flex-direction: column !important;
+  }
+  .cv-sidebar {
+    width: 100% !important;
+    border-right: none !important;
+    border-bottom: 1px solid #e2e7f2 !important;
+  }
+  .cv-sidebar-inner {
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    gap: 2rem !important;
+  }
+  .cv-sidebar-section {
+    min-width: 180px !important;
+  }
+  .pres-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .maincol {
+    padding: 1.5rem !important;
+  }
+}
+@media (max-width: 560px) {
+  .topbar {
+    padding: 10px 14px !important;
+  }
+  .page-wrap {
+    padding: 8px 8px 40px !important;
+  }
+  .cv-sidebar-inner {
+    padding: 1.2rem !important;
+  }
+  .maincol {
+    padding: 1.1rem !important;
+  }
+}
